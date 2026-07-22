@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=GuestLecture
+comment0.text=\r\n\ Guest\ Lecture\ activity\ type\ that\ overrides\ CampusActivity.\r\n\r\n\ @author\ Inno\ Paolo\ Burgos\ de\ Leoz\r\n\ @version\ 1.0\r\n
+comment1.params=id\ name\ date\ maxCapacity\ speakerName
+comment1.target=GuestLecture(java.lang.String,\ java.lang.String,\ java.lang.String,\ int,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getActivityInfo()
+numComments=3

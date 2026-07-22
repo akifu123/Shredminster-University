@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=VolunteerRegistration
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ VolunteerRegistration\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=participant\ activity
+comment1.target=VolunteerRegistration(Participant,\ CampusActivity)
+comment2.params=
+comment2.target=java.lang.String\ getRegistrationDetails()
+numComments=3

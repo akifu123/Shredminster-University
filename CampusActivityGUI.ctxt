@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=CampusActivityGUI
+comment0.text=\r\n\ This\ will\ create\ a\ GUI\ window\ using\ JavaFX\r\n\r\n\ @author\ Ahnaf\ Akif,\ Inno\ Paolo\ Burgos\ de\ Leoz\r\n\ @version\ 1.1\r\n
+comment1.params=stage
+comment1.target=void\ start(javafx.stage.Stage)
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3

@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Workshop
+comment0.text=\r\n\ Workshop\ activity\ type\ that\ overrides\ CampusActivity.\r\n\ \r\n\r\n\ @author\ Inno\ Paolo\ Burgos\ de\ Leoz\r\n\ @version\ 1.0\r\n
+comment1.params=id\ name\ date\ maxCapacity\ materialsNeeded
+comment1.target=Workshop(java.lang.String,\ java.lang.String,\ java.lang.String,\ int,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getActivityInfo()
+numComments=3

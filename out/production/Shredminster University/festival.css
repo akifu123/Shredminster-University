@@ -1,0 +1,143 @@
+.side-left {
+    -fx-background-color:
+        radial-gradient(
+            focus-angle 45deg,
+            focus-distance 20%,
+            center 0% 0%,
+            radius 70%,
+            rgba(255, 60, 0, 0.25),
+            rgba(255, 45, 45, 0.10),
+            rgba(0, 0, 0, 0.0)
+        );
+}
+
+.side-right {
+    -fx-background-color:
+        radial-gradient(
+            focus-angle 225deg,
+            focus-distance 20%,
+            center 100% 100%,
+            radius 75%,
+            rgba(255, 123, 0, 0.22),
+            rgba(255, 0, 80, 0.08),
+            rgba(0, 0, 0, 0.0)
+        );
+}
+
+.root {
+    -fx-padding: 15;
+    -fx-background-color:
+        radial-gradient(center 50% 40%, radius 120%,
+            rgba(0, 0, 0, 0.85),
+            rgba(10, 10, 25, 1.0)
+        );
+
+    -fx-font-family: "Segoe UI";
+    -fx-text-fill: #f2f2f2;
+}
+
+.label {
+    -fx-text-fill: #eaeaea;
+}
+
+.image-view {
+    -fx-effect: dropshadow(gaussian, red, 20, 0.3, 0, 0);
+}
+
+.title-label {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Impact";
+    /* -fx-text-fill: #ff3300; */
+    -fx-text-fill: #f6eaea;
+    -fx-effect: dropshadow(gaussian, #ff6600, 15, 0.5, 0, 0);
+     /* -fx-effect: dropshadow(gaussian,
+        rgba(255, 45, 45, 0.6),
+        12, 0.4, 0, 0
+    );
+    -fx-effect: dropshadow(gaussian, rgba(255,45,45,0.35), 8, 0.3, 0, 1); */
+}
+
+.list-view {
+    -fx-background-color: rgba(10, 10, 20, 0.85);
+    -fx-border-color: #ff2d2d;
+    -fx-border-width: 0.5;
+    -fx-padding: 5;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.list-cell {
+    -fx-text-fill: #ffffff;
+    -fx-background-color: transparent;
+}
+
+.list-cell:hover {
+    -fx-background-color: rgba(255,45,45,0.15);
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: linear-gradient(to right, #ff2d2d, #ff7b00);
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+}
+
+.lineup-section {
+    -fx-border-color: #ff2d2d;
+    -fx-border-width: 1;
+    -fx-padding: 10;
+    -fx-background-color: rgba(0,0,0,0.4);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+.details-label {
+    -fx-background-color: rgba(22, 8, 8, 0.45);
+    -fx-padding: 3;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to right, #1a1a2e, #16213e);
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #ff2d2d;
+    -fx-border-width: 1;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(255,45,45,0.3), 8, 0.2, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to right, #ff2d2d, #ff7b00);
+    -fx-text-fill: black;
+} 
+
+.radio-button {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.radio-button .radio {
+    -fx-border-color: #ff2d2d;
+    -fx-background-color: transparent;
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: #ff2d2d;
+}
+
+.radio-button:hover {
+    -fx-text-fill: #ff7b00;
+}
+
+.result-label {
+    -fx-font-style: italic;
+    /* -fx-background-color: rgba(0,0,0,0.45); */
+    -fx-padding: 3;
+}
+
+.status-dot {
+    -fx-fill: #00ff66;
+    -fx-effect: dropshadow(gaussian, #00ff66, 10, 0.5, 0, 0);
+}

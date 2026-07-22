@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=CampusActivityPlanner
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ CampusActivityPlanner\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=CampusActivityPlanner()
+comment2.params=
+comment2.target=java.util.ArrayList\ getAllActivities()
+comment2.text=\r\n\ \ \ \ public\ void\ addActivity(CampusActivity\ a){\r\n\ \ \ \ \ \ \ \ activities.add(a);\r\n\ \ \ \ \ \r\n\ \ \ \ }\r\n\r\n\r\n\ \ \ \ public\ String\ register(Participant\ p,\ CampusActivity\ a){\r\n\ \ \ \ \ \ \ \ Registration\ reg\ \=\ Registration.registerParticipant(p,a);\r\n\r\n\ \ \ \ \ \ \ \ if(reg\ \=\=\ null)\ {\r\n\ \ \ \ \ \ \ \ \ \ \ \ return\ "Participant\ already\ registered";\r\n\ \ \ \ \ \ \ \ }\r\n\r\n\ \ \ \ \ \ \ \ return\ reg.getRegistrationDetails();\r\n\ \ \ \ }\r\n\r\n\ \ \ \ public\ ArrayList<Registration>\r\n\ \ \ \ getRegistrationsForActivity(String\ id)\ {\r\n\r\n\ \ \ \ \ \ \ \ ArrayList<Registration>\ result\ \=\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ new\ ArrayList<>();\r\n\r\n\ \ \ \ \ \ \ \ for(Registration\ r\ \:\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Registration.getRegistrations())\ {\r\n\r\n\ \ \ \ \ \ \ \ \ \ \ \ if(r.getActivity()\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .getID()\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .equals(id))\ {\r\n\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ result.add(r);\r\n\ \ \ \ \ \ \ \ \ \ \ \ }\r\n\ \ \ \ \ \ \ \ }\r\n\r\n\ \ \ \ \ \ \ \ return\ result;\r\n\ \ \ \ }\r\n
+comment3.params=id
+comment3.target=CampusActivity\ getActivityById(java.lang.String)
+comment4.params=
+comment4.target=java.util.ArrayList\ getActivitiesSortedByName()
+comment5.params=
+comment5.target=java.util.ArrayList\ getAvailableActivities()
+comment6.params=p\ a
+comment6.target=java.lang.String\ register(Participant,\ CampusActivity)
+comment7.params=p\ a\ comment
+comment7.target=java.lang.String\ register(Participant,\ CampusActivity,\ java.lang.String)
+comment8.params=id
+comment8.target=java.util.ArrayList\ getRegistrationsForActivity(java.lang.String)
+comment9.params=
+comment9.target=long\ getTotalRegistrationCount()
+numComments=10

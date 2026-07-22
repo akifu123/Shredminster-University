@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Registration
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Registration\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=participant\ activity
+comment1.target=Registration(Participant,\ CampusActivity)
+comment2.params=
+comment2.target=Participant\ getParticipant()
+comment3.params=
+comment3.target=CampusActivity\ getActivity()
+comment4.params=
+comment4.target=java.lang.String\ getRegistrationDetails()
+comment5.params=participant\ activity
+comment5.target=Registration\ createRegistration(Participant,\ CampusActivity)
+comment5.text=\r\n\ \ \ \ public\ static\ boolean\ register(Participant\ participant){\r\n\ \ \ \ \ \ \ \ String\ id\ \=\ participant.getParticipantId();\r\n\ \ \ \ \r\n\ \ \ \ \ \ \ \ if(registeredIds.contains(id)){\r\n\ \ \ \ \ \ \ \ \ \ \ \ return\ false;\r\n\ \ \ \ \ \ \ \ }\r\n\ \ \ \ \ \ \ registeredIds.add(id);\r\n\ \ \ \ \ \ \ \ return\ true;\r\n\ \ \ \ }\r\n\r\n\ \ \ \ public\ static\ boolean\ register(Participant\ participant,\ String\ comment){\r\n\ \ \ \ \ \ \ \ return\ register(participant);\r\n\ \ \ \ }\r\n
+numComments=6
